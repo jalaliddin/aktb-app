@@ -14,7 +14,10 @@ class Dashboard extends Page
     protected function getWidgets(): array
     {
         return [
+
             \App\Filament\Widgets\SimcardStats::class,
+            // \App\Filament\Widgets\MobileOperatorStatsTempWidget::class,
+            \App\Filament\Widgets\CompanySimcardStatsWidget::class,
         ];
     }
 

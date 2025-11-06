@@ -57,4 +57,8 @@ class Simcard extends Model
                substr($this->number, 5, 2) . ' ' . 
                substr($this->number, 7, 2);
     }
+        public function mobileOperator(): BelongsTo
+    {
+        return $this->belongsTo(MobileOperator::class);
+    }
 }

@@ -34,4 +34,8 @@ class Position extends Model
             'company_id'
         );
     }
+        public function getCompanyNameAttribute(): ?string
+    {
+        return $this->department->company->name ?? null;
+    }
 }
